@@ -1,3 +1,11 @@
-| column name | data type | whatever |
+# Users
+| column name | data type | details |
 | --- | --- | --- |
-| `id` | int | shls |
+| id | integer | not null, primary key |
+| username | string | not null, unique |
+| f_name | string | not null |
+| l_name | string | not null |
+| email | string | not null, unique |
+| password_digest | string | not null |
+| session_token | string | not null, unique |
+| created_at | datetime | not null |
