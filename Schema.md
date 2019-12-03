@@ -9,3 +9,15 @@
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
+
+# Bookings
+| column name | data type | details |
+| --- | --- | --- |
+
+# Amenities
+| column name | data type | details |
+| --- | --- | --- |
+
+# Reviews
+| column name | data type | details |
+| --- | --- | --- |
