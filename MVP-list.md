@@ -1,8 +1,8 @@
 # MVP list
-## Hosting on Heroku
-## Production Readme
-## New Account Creation/Login/Demo
-## Spots
-## Bookings
-## Spots Search
-## Reviews
+### 1. Hosting on Heroku
+### 2. Production Readme
+### 3. New Account Creation/Login/Demo
+### 4. Spots
+### 5. Bookings
+### 6. Spots Search
+### 7. Reviews
