@@ -35,9 +35,17 @@
 | check_in | datetime | not null | 
 | check_out | datetime |not null |
 
+# Amenities/Activities/Listings Join
+| column name | data type | details |
+| --- | --- | --- |
+| listing_id| integer |  |
+| amenity_id | integer |  |
+| activity_id | integer |  |
+
 # Amenities
 | column name | data type | details |
 | --- | --- | --- |
+| id | integer | not null, primary key|
 | showers | boolean | not null |
 | toilets | boolean | not null |
 | parking | boolean | not null |
@@ -47,6 +55,7 @@
 # Activities
 | column name | data type | details |
 | --- | --- | --- |
+| id | integer | not null, primary key|
 | fishing | boolean | not null |
 | hiking | boolean | not null |
 | swimming | boolean | not null |
