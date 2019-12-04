@@ -70,3 +70,10 @@
 | listing_id | integer | not null |
 | title| string| not null|
 | body | text | not null|
+
+# Photos
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| url | string | not null |
+| listing_id | integer | not null |
