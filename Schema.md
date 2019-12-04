@@ -19,9 +19,11 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| location | integer | not null, primary key |
-| price | integer | not null, primary key |
-| capacity | integer | not null, primary key |
+| name | string | not null |
+| description | text | not null |
+| location | integer | not null |
+| price | integer | not null |
+| capacity | integer | not null |
 
 # Bookings
 | column name | data type | details |
