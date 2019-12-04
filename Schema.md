@@ -13,11 +13,35 @@
 # Bookings
 | column name | data type | details |
 | --- | --- | --- |
+| id | integer | not null, primary key |
+| guest_id | integer | not null |
+| listing_id | integer |not null |
+| check_in | datetime | not null | 
+| check_out | datetime |not null |
 
 # Amenities
 | column name | data type | details |
 | --- | --- | --- |
+| showers | boolean | not null |
+| toilets | boolean | not null |
+| parking | boolean | not null |
+| wifi | boolean | not null |
+| pets | boolean | not null |
+
+# Activities
+| column name | data type | details |
+| --- | --- | --- |
+| fishing | boolean | not null |
+| hiking | boolean | not null |
+| swimming | boolean | not null |
+| campfire | boolean | not null |
+| stargazing | boolean | not null |
 
 # Reviews
 | column name | data type | details |
 | --- | --- | --- |
+| id | integer | not null, primary key|
+| author_id | integer | not null |
+| listing_id | integer | not null |
+| title| string| not null|
+| body | text | not null|
