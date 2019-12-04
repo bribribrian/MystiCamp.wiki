@@ -1,5 +1,5 @@
 
-entities: {
+   entities: {
     users: {
       1: {
         id: 1,
@@ -66,3 +66,4 @@ entities: {
         body: "The place is great!"
       }
      }
+    }
