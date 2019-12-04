@@ -1,5 +1,5 @@
-
-   entities: {
+    {
+    entities: {
     users: {
       1: {
         id: 1,
@@ -66,4 +66,13 @@
         body: "The place is great!"
       }
      }
-    }
+    },
+    ui: {
+       loading: true/false
+    },
+    errors: {
+    login: ["Incorrect username/password combination"],
+    reviewForm: ["Review title cannot be blank"],
+    },
+    session: { currentUserId: 25 }
+    } 
