@@ -74,5 +74,5 @@
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review title cannot be blank"],
     },
-    session: { currentUserId: 25 }
+    session: { currentUserId: 1 }
     } 
