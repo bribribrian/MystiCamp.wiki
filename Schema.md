@@ -10,6 +10,14 @@
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 
+# Listings
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| location | integer | not null, primary key |
+| price | integer | not null, primary key |
+| capacity | integer | not null, primary key |
+
 # Bookings
 | column name | data type | details |
 | --- | --- | --- |
