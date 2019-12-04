@@ -1,0 +1,67 @@
+
+
+entities: {
+    users: {
+      1: {
+        id: 1,
+        userName: 'FloydBarber27',
+        firstName: 'Kurt',
+        lastName: 'Cobain',
+        emailAddress: 'EndlessNameless@hotmail.com',
+      }
+      2: {
+        id: 2,
+        userName: 'WaveForm33',
+        firstName: 'Nikola',
+        lastName: 'Tesla',
+        emailAddress: 'FreeEnergyEther@yahoo.com',
+      }
+    }
+    listings: {
+      1: {
+        id: 1,
+        location: '',
+        price: '100',
+        capacity: '25',
+      }
+    }
+    bookings: {
+      1: {
+        id: 1,
+        guest_id: 1,
+        listing_id: 1,
+        check_in: '6/26/20',
+        check_out: '6/30/20',
+      }
+     }
+     Amenities: {
+      1: {
+        id: 1,
+        listing_id: 1,
+        showers: true,
+        toilets: true,
+        parking: false,
+        wifi: false,
+        pets: true,
+      }
+     }
+     Activities: {
+      1: {
+        id: 1,
+        listing_id: 1,
+        fishing: true,
+        hiking: true,
+        swimming: false,
+        campfire: false,
+        stargazing: true,
+      }
+     }
+     reviews: {
+      1: {
+        id: 1,
+        author_id: 1,
+        listing_id: true,
+        title: "I'm so happy!",
+        body: "The place is great!"
+      }
+     }
