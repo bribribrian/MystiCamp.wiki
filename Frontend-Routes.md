@@ -4,7 +4,7 @@
 - Root
   - App
     - NavBar
-    - (main component goes here)
+    - Main
     - Footer
 
 ### The following routes, defined in App, will render components between NavBar and Footer.
@@ -15,16 +15,14 @@
    - SessionForm
 - /signup
    - SessionForm
-- /feed
-   - ChirpIndex
-     - ChirpIndexItem
+- /listings
+   - ListingsIndex
+     - ListingsIndexItem
+- /listings/:id
+   - ListingsShow
+- /listings/:id
+   - ChirpForm
+- /bookings
+   - bookings
 - /users/:userId
-   - ProfileComponent
-   - ChirpIndex
-     - ChirpIndexItem
-- /chirps/new
-   - ChirpForm
-- /chirps/:chirpId
-   - ChirpShow
-- /chirps/:chirpId/edit
-   - ChirpForm
+   - Profile
