@@ -25,4 +25,4 @@ The following routes, defined in App, will render components between NavBar and 
 - /bookings
    - bookings
 - /users/:userId
-   - Profile
+   - profile (may not need)
