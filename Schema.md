@@ -20,11 +20,14 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | string | not null |
+| title | string | not null |
 | description | text | not null |
 | location | integer | not null |
 | price | integer | not null |
 | capacity | integer | not null |
+| minimum stay | integer | not null |
+| rating | float | not null |
+
 
 # Bookings
 | column name | data type | details |
@@ -35,22 +38,33 @@
 | check_in | datetime | not null | 
 | check_out | datetime |not null |
 
-# Amenities/Activities/Listings Join
+# Amenities/Activities/Essentials/Listings Join
 | column name | data type | details |
 | --- | --- | --- |
 | listing_id| integer |  |
 | amenity_id | integer |  |
 | activity_id | integer |  |
+| essential_is | integer |  |
+
+# Essentials
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| campfire | boolean | not null |
+| toilets | boolean | not null|
+| pets | boolean |not null|
 
 # Amenities
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | showers | boolean | not null |
-| toilets | boolean | not null |
-| parking | boolean | not null |
+| bins | boolean | not null |
+| picnic_tables | boolean | not null |
 | wifi | boolean | not null |
-| pets | boolean | not null |
+| kitchen | boolean | not null |
+| potable_water | boolean | not null |
+
 
 # Activities
 | column name | data type | details |
@@ -59,8 +73,21 @@
 | fishing | boolean | not null |
 | hiking | boolean | not null |
 | swimming | boolean | not null |
-| campfire | boolean | not null |
-| stargazing | boolean | not null |
+| biking | boolean | not null |
+| wildlife_watching | boolean | not null |
+| horseback_riding | boolean | not null |
+| paddling | boolean | not null |
+| climbing | boolean | not null |
+
+# Lodging
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| lodging type | string | not null |
+| number_sites | integer | not null |
+| max_guests | integer | not null |
+| accessibility | string | not null |
+| ada_access | boolean |not null
 
 # Reviews
 | column name | data type | details |
