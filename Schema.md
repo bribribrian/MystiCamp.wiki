@@ -89,14 +89,35 @@
 | accessibility | string | not null |
 | ada_access | boolean |not null
 
-# Reviews
+# Vibe
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
+| elevation | integer | not null |
+| temperature | integer | not null |
+| distance | integer | not null |
+
+# Terrain
+
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| forest | boolean | not null |
+| lake | boolean | not null |
+| mountain | boolean | not null |
+| waterfall | boolean | not null |
+| swimming_hole | boolean | not null |
+| prairie_meadow | boolean | not null |
+| river_stream | boolean | not null |
+
+# Reviews
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
 | author_id | integer | not null |
 | listing_id | integer | not null |
-| title| string| not null|
-| body | text | not null|
+| title| string| not null |
+| body | text | not null |
 
 # Photos
 | column name | data type | details |
