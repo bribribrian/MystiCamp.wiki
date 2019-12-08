@@ -15,13 +15,9 @@
 - DELETE /api/listings/:id - may not need
 ## bookings
 - POST /api/bookings - create a booking
-- GET /api/bookings - returns a booking
 - DELETE /api/bookings/:id - removes a booking
 - PATCH /api/bookings/:id - updates a booking
 ## reviews
 - POST /api/reviews/ - create a review
-- GET /api/reviews/:id - returns a review
 - PATCH /api/reviews/:id/edit - update a review
 - DELETE /api/reviews/:id - remove a review
-
-Note: likes does not include a GET route because we will have these routes render the - -api/chirps/show.json.jbuilder view. See Sample State.
