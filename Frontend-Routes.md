@@ -21,7 +21,6 @@ The following routes, defined in App, will render components between NavBar and 
 - /listings/:id
    - ListingsShow
 - /listings/:id
-   - ChirpForm
 - /bookings
    - bookings
 - /users/:userId
