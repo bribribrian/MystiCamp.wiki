@@ -3,10 +3,10 @@
     users: {
       1: {
         id: 1,
-        userName: 'FloydBarber27',
+        username: 'FloydBarber27',
         firstName: 'Kurt',
         lastName: 'Cobain',
-        emailAddress: 'EndlessNameless@hotmail.com',
+        email: 'EndlessNameless@hotmail.com',
       }
       2: {
         id: 2,
