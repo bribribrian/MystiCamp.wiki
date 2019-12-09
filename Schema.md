@@ -23,6 +23,7 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | description | text | not null |
+| host_id | integer | not null |
 | lat | float | not null |
 | lng | float | not null |
 | state | string | not null |
