@@ -20,6 +20,9 @@ The following routes, defined in App, will render components between `NavBar` an
      - `ListingsIndexItem`
 - /listings/:id
    - ListingsShow
+     - `Photos`
+     - `
+     - `Comments`
 - /listings/:id
 - /bookings
    - `bookings`
