@@ -4,8 +4,8 @@
       1: {
         id: 1,
         username: 'FloydBarber27',
-        firstName: 'Kurt',
-        lastName: 'Cobain',
+        firstName: 'Billy',
+        lastName: 'Williams',
         email: 'EndlessNameless@hotmail.com',
       }
       2: {
