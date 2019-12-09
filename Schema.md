@@ -39,6 +39,7 @@
 | id | integer | not null, primary key |
 | guest_id | integer | not null |
 | listing_id | integer |not null |
+| num_guests | integer |not null |
 | check_in | datetime | not null | 
 | check_out | datetime |not null |
 
