@@ -124,6 +124,7 @@
 | listing_id | integer | not null |
 | title| string| not null |
 | body | text | not null |
+| recommended | boolean | not null |
 
 # Photos
 | column name | data type | details |
