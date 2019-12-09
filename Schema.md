@@ -6,7 +6,8 @@
 | f_name | string | not null |
 | l_name | string | not null |
 | email | string | not null, indexed, unique |
-| location | point |
+| lat | float |
+| lng | float |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
@@ -22,7 +23,8 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | description | text | not null |
-| location | integer | not null |
+| lat | float | not null |
+| lng | float | not null |
 | price | integer | not null |
 | capacity | integer | not null |
 | minimum stay | integer | not null |
