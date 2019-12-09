@@ -25,6 +25,8 @@
 | description | text | not null |
 | lat | float | not null |
 | lng | float | not null |
+| state | string | not null |
+| area | string | not null |
 | price | integer | not null |
 | capacity | integer | not null |
 | minimum stay | integer | not null |
