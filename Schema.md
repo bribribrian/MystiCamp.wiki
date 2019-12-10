@@ -30,6 +30,9 @@
 | price | integer | not null |
 | capacity | integer | not null |
 | minimum stay | integer | not null |
+| elevation| integer | not null|
+| temperature | integer | not null |
+| distance | integer | not null |
 | rating | float | not null |
 
 
