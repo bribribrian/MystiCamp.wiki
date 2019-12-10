@@ -58,34 +58,25 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
-| campfire | boolean | not null |
-| toilets | boolean | not null|
-| pets | boolean |not null|
+| type | string | not null |
 
 # Amenities
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
-| showers | boolean | not null |
-| bins | boolean | not null |
-| picnic_tables | boolean | not null |
-| wifi | boolean | not null |
-| kitchen | boolean | not null |
-| potable_water | boolean | not null |
-
+| type | string| not null |
 
 # Activities
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
-| fishing | boolean | not null |
-| hiking | boolean | not null |
-| swimming | boolean | not null |
-| biking | boolean | not null |
-| wildlife_watching | boolean | not null |
-| horseback_riding | boolean | not null |
-| paddling | boolean | not null |
-| climbing | boolean | not null |
+| type | string | not null |
+
+# Terrain
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| type | string | not null |
 
 # Lodging
 | column name | data type | details |
@@ -96,19 +87,6 @@
 | max_guests | integer | not null |
 | accessibility | string | not null |
 | ada_access | boolean |not null
-
-# Terrain
-
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key|
-| forest | boolean | not null |
-| lake | boolean | not null |
-| mountain | boolean | not null |
-| waterfall | boolean | not null |
-| swimming_hole | boolean | not null |
-| prairie_meadow | boolean | not null |
-| river_stream | boolean | not null |
 
 # Reviews
 | column name | data type | details |
