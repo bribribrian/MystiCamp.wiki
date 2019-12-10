@@ -70,7 +70,8 @@
         author_id: 1,
         listing_id: true,
         title: "I'm so happy!",
-        body: "The place is great!"
+        body: "The place is great!",
+        recommended: true,
       }
      }
     },
