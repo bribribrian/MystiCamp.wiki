@@ -97,14 +97,6 @@
 | accessibility | string | not null |
 | ada_access | boolean |not null
 
-# Vibe
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key|
-| elevation | integer | not null |
-| temperature | integer | not null |
-| distance | integer | not null |
-
 # Terrain
 
 | column name | data type | details |
