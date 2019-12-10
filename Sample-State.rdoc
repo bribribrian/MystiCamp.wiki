@@ -46,22 +46,12 @@
       1: {
         id: 1,
         listing_id: 1,
-        showers: true,
-        toilets: true,
-        parking: false,
-        wifi: false,
-        pets: true,
       }
      }
      Activities: {
       1: {
         id: 1,
         listing_id: 1,
-        fishing: true,
-        hiking: true,
-        swimming: false,
-        campfire: false,
-        stargazing: true,
       }
      }
      reviews: {
