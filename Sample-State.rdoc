@@ -24,6 +24,12 @@
         location: '',
         price: 100,
         capacity: 25,
+        minimum_stay: 2,
+        lodging_type: cabin,
+        num_sites: 5,
+        max_guests: 4,
+        accessibility: 'parking',
+        ada_access: true,
       }
     }
     bookings: {
