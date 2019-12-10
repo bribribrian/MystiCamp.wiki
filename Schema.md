@@ -51,13 +51,13 @@
 | check_in | datetime | not null | 
 | check_out | datetime |not null |
 
-# Amenities/Activities/Essentials/Listings Join
+# Attributes/Listings Join
 | column name | data type | details |
 | --- | --- | --- |
-| listing_id| integer |  |
-| amenity_id | integer |  |
-| activity_id | integer |  |
-| essential_is | integer |  |
+| id | integer | not_null, primary key  |
+| attribute_id | integer | foreign_key |
+| attribute_type | string | not null |
+| listing_id | integer | foreign_key |
 
 # Essentials
 | column name | data type | details |
