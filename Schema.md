@@ -30,6 +30,11 @@
 | price | integer | not null |
 | capacity | integer | not null |
 | minimum stay | integer | not null |
+| lodging_type | string | not null |
+| num_sites | integer | not null |
+| max_guests | integer | not null |
+| accessibility | string | not null |
+| ada_access | boolean | not null |
 | elevation| integer | not null|
 | temperature | integer | not null |
 | distance | integer | not null |
@@ -77,16 +82,6 @@
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | type | string | not null |
-
-# Lodging
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key|
-| lodging type | string | not null |
-| number_sites | integer | not null |
-| max_guests | integer | not null |
-| accessibility | string | not null |
-| ada_access | boolean |not null
 
 # Reviews
 | column name | data type | details |
